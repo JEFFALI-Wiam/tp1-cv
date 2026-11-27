@@ -1,7 +1,3 @@
-/* =========================
-   RESET
-========================= */
-
 *,
 *::before,
 *::after {
@@ -9,13 +5,7 @@
     margin: 0;
     padding: 0;
 }
-
-/* =========================
-   VARIABLES
-========================= */
-
 :root {
-    /* Couleurs */
     --color-primary: #245c70;
     --color-text: #222222;
     --color-secondary: #607d8b;
@@ -23,20 +13,13 @@
     --color-light: #f1f5f7;
     --color-border: #245c70;
 
-    /* Espacements */
     --space-1: 0.5rem;
     --space-2: 1rem;
     --space-3: 1.5rem;
     --space-4: 2rem;
 
-    /* Arrondis */
     --radius: 0.5rem;
 }
-
-/* =========================
-   STYLE GÉNÉRAL
-========================= */
-
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--color-background);
@@ -44,16 +27,10 @@ body {
     line-height: 1.5;
     padding: var(--space-2);
 }
-
 .cv {
     max-width: 75rem;
     margin: 0 auto;
 }
-
-/* =========================
-   EN-TÊTE
-========================= */
-
 .cv__header {
     display: flex;
     flex-direction: column;
@@ -62,7 +39,6 @@ body {
     padding: var(--space-2);
     margin-bottom: var(--space-3);
 }
-
 .cv__photo {
     width: 90px;
     height: 110px;
@@ -70,7 +46,6 @@ body {
     border: 2px solid var(--color-primary);
     border-radius: var(--radius);
 }
-
 .cv__identity {
     text-align: center;
 }
@@ -80,79 +55,51 @@ body {
     font-size: 1.5rem;
     margin-bottom: var(--space-1);
 }
-
 .cv__title {
     color: var(--color-primary);
     font-weight: bold;
 }
-
-/* =========================
-   LAYOUT PRINCIPAL
-========================= */
-
 .cv__layout {
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--space-3);
 }
-
 .cv__sidebar {
     padding: var(--space-2);
     border-bottom: 2px solid var(--color-border);
 }
-
 .cv__content {
     min-width: 0;
     padding: var(--space-2);
 }
-
-/* =========================
-   SIDEBAR
-========================= */
-
 .sidebar-section {
     margin-bottom: var(--space-3);
 }
-
 .sidebar-section__title {
     color: var(--color-primary);
     font-size: 1rem;
     margin-bottom: var(--space-1);
 }
-
 .sidebar-section ul {
     padding-left: var(--space-3);
 }
-
 .sidebar-section li,
 .sidebar-section p {
     font-size: 0.88rem;
     margin-bottom: 0.25rem;
 }
-
-/* =========================
-   CONTACT
-========================= */
-
 .contact {
     list-style: none;
     padding: 0;
 }
-
 .contact__item {
     margin-bottom: var(--space-1);
     overflow-wrap: anywhere;
 }
-
 .contact__item a {
     color: var(--color-text);
     text-decoration: none;
 }
-
-/* =========================
-   COMPÉTENCES
-========================= */
-
 .skills {
     display: flex;
     flex-wrap: wrap;
@@ -160,18 +107,12 @@ body {
     padding: 0;
     list-style: none;
 }
-
 .skills__item {
     padding: var(--space-1);
     background-color: var(--color-light);
     border-radius: var(--radius);
     font-size: 0.85rem;
 }
-
-/* =========================
-   CONTENU
-========================= */
-
 .content-section {
     margin-bottom: var(--space-3);
 }
@@ -183,21 +124,14 @@ body {
     padding-bottom: var(--space-1);
     border-bottom: 1px solid var(--color-border);
 }
-
-/* =========================
-   ÉLÉMENTS DU CV
-========================= */
-
 .cv-item {
     margin-bottom: var(--space-3);
     padding-left: var(--space-2);
 }
-
 .cv-item h3 {
     font-size: 0.95rem;
     margin-bottom: 0.25rem;
 }
-
 .cv-item time {
     display: block;
     color: var(--color-secondary);
@@ -205,31 +139,22 @@ body {
     font-weight: bold;
     margin-bottom: 0.25rem;
 }
-
 .cv-item p {
     font-size: 0.88rem;
     margin-bottom: 0.25rem;
 }
-
 .cv-item__subtitle {
     color: var(--color-secondary);
     font-style: italic;
 }
-
 .cv-item ul {
     padding-left: var(--space-3);
     margin-top: var(--space-1);
 }
-
 .cv-item li {
     font-size: 0.88rem;
     margin-bottom: 0.25rem;
 }
-
-/* =========================
-   FOOTER
-========================= */
-
 .cv__footer {
     display: flex;
     flex-direction: column;
@@ -238,61 +163,41 @@ body {
     margin-top: var(--space-3);
     border-top: 1px solid var(--color-border);
 }
-
 .footer-links {
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-2);
     list-style: none;
 }
-
 .footer-links a {
     color: var(--color-primary);
     text-decoration: none;
     font-weight: bold;
 }
-
-/* =========================
-   FOCUS CLAVIER
-========================= */
-
 a:focus-visible {
     outline: 3px solid var(--color-primary);
     outline-offset: 3px;
 }
-
-/* =========================
-   VERSION TABLETTE / PC
-========================= */
-
 @media (min-width: 768px) {
-
-    /* En-tête */
     .cv__header {
         flex-direction: row;
         align-items: center;
         justify-content: flex-start;
         gap: var(--space-3);
     }
-
     .cv__photo {
         flex-shrink: 0;
     }
-
     .cv__identity {
         text-align: left;
     }
-
     .cv__identity h1 {
         font-size: 2.5rem;
     }
-
-    /* Deux colonnes */
     .cv__layout {
         grid-template-columns: 30% 70%;
         gap: 0;
     }
-
     .cv__sidebar {
         border-bottom: none;
         border-right: 2px solid var(--color-border);
